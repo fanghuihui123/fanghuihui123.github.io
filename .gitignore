@@ -1,0 +1,6 @@
+node_modules/
+dist/
+npm_dev_error.txt
+npm_dev_output.txt
+npm_output.txt
+nul

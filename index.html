@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>实时手势识别 + Canvas 粒子交互</title>
+  </head>
+  <body>
+    <div id="app">
+      <video id="webcam" autoplay playsinline muted></video>
+      <canvas id="canvas"></canvas>
+
+      <div id="loading-overlay">
+        <div id="loading-content">
+          <div class="spinner" aria-hidden="true"></div>
+          <p id="loading-text">正在初始化摄像头...</p>
+        </div>
+      </div>
+
+      <div id="gesture-hint" aria-live="polite"></div>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
